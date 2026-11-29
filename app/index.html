@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas: National Statistics Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/overview"><span class="brand-mark">S</span> StatAtlas</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/overview">Overview</a>
+    <a href="#/trends">Trends</a>
+    <a href="#/regions">Regions</a>
+    <a href="#/compare">Compare</a>
+    <a href="#/sources">Sources</a>
+  </nav>
+  <label class="country-pick">Country
+    <select id="countrySelect" aria-label="Choose country"></select>
+  </label>
+</header>
+<main id="app" class="page"></main>
+<footer class="footer">
+  <p>StatAtlas presents published national figures with their source and year on every card. Figures are rounded for display; use the Sources page for the exact series.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
